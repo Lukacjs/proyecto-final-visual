@@ -1,0 +1,17 @@
+.app-container {
+  text-align: center;
+  padding: 2rem;
+  background: linear-gradient(135deg, #cfd9df, #e2ebf0);
+  min-height: 100vh;
+}
+
+.usuarios-grid {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 2rem;
+}
+
+h1 {
+  color: #333;
+}
